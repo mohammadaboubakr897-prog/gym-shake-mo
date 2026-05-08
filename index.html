@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gym Shark Boxing Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Gym Shark Boxing Hub</h1>
+<p>Simple boxing website for beginners.</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+<section class="hero">
+<div>
+<h2>Welcome</h2>
+<p>
+This website talks about beginner boxing training,
+discipline, fitness, and confidence.
+</p>
+
+<button onclick="showMotivation()">Click For Motivation</button>
+<p id="motivationText"></p>
+</div>
+
+<img src="tyson.jpeg" alt="Mike Tyson">
+</section>
+
+<section>
+<h2>Training Basics</h2>
+
+<div class="cards">
+
+<article class="card">
+<h3>Footwork</h3>
+<p>Footwork helps boxers move fast and stay balanced.</p>
+</article>
+
+<article class="card">
+<h3>Punching</h3>
+<p>Practice helps improve speed and timing.</p>
+</article>
+
+<article class="card">
+<h3>Defense</h3>
+<p>Defense is important for blocking and avoiding punches.</p>
+</article>
+
+</div>
+</section>
+
+<section>
+<h2>Boxing Inspiration</h2>
+
+<img class="big-image" src="ali-win.jpeg" alt="Muhammad Ali">
+</section>
+
+<section>
+<h2>Training Video</h2>
+
+<div class="video-box">
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/D8DouKeOkfI"
+title="Boxing Video"
+allowfullscreen></iframe>
+</div>
+</section>
+
+<section>
+<h2>Quick Workout</h2>
+
+<button onclick="showWorkout()">Show Workout</button>
+<p id="workoutText"></p>
+</section>
+
+</main>
+
+<footer>
+<p>CS430 Final Project - Gym Shark Boxing Hub</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
